@@ -1,0 +1,49 @@
+# ====================================
+# GUI Application Configuration
+# ====================================
+
+[textStrings]
+# Text displayed when the application is idle
+INTRO_TEXT = "Oczekiwanie na połączenie..."
+CENTER_TEXT = "Proszę zeskanować bilet."
+LOCKED_TEXT = "Osiągnięto limit wejść."
+
+# Application name and version
+APP_NAME = "KC05 GUI"
+APP_VERSION = "1.0"
+
+# Organization or company name
+ORG_NAME = "Transcom System Sp. z o.o."
+
+
+[tcpConnection]
+# TCP port used for network communication
+TCP_PORT = 1010
+
+
+[paths]
+# Paths to background and logo images
+CHRISTMASS_BACKGROUND_PATH = "file:///c:/users/serwisk/desktop/kc05/kc05gui/nowe gui - qt/images/background_christmass.png"
+SUMMER_BACKGROUND_PATH = "file:///c:/users/serwisk/desktop/kc05/kc05gui/nowe gui - qt/images/background_summer.png"
+SPRING_BACKGROUND_PATH = "file:///c:/users/serwisk/desktop/kc05/kc05gui/nowe gui - qt/images/background_spring.png"
+FALL_BACKGROUND_PATH = "file:///c:/users/serwisk/desktop/kc05/kc05gui/nowe gui - qt/images/background_fall.png"
+
+INTRO_BACKGROUND_PATH = "file:///c:/users/serwisk/desktop/kc05/kc05gui/nowe gui - qt/images/screen-intro.png"
+LOGO_PATH = "file:///c:/users/serwisk/desktop/kc05/kc05gui/nowe gui - qt/images/TCS_LOGO_V3.png"
+
+# Text displayed at the top banner of the GUI
+TOP_BANNER_PATH = "file:///c:/users/serwisk/desktop/kc05/kc05gui/nowe gui - qt/images/banner.png"
+
+
+[guiConfig]
+# Font and color settings for center text
+CENTER_TEXT_FONT_SIZE = 50
+CENTER_TEXT_COLOR = "white" 
+
+
+[sezonDates]
+# daty początku kolejnych sezonów (zmiana grafiki tła)
+SUMMER_START_DATE = 2000-06-21      # początek lata
+CHRISTMASS_START_DATE = 2000-12-01  # początek okresu świątecznego
+SPRING_START_DATE = 2000-03-20      # początek wiosny
+FALL_START_DATE = 2000-09-23        # początek jesieni
